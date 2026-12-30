@@ -15,3 +15,20 @@
 
 /* Keep long legal page titles readable on narrow screens. */
 @media(max-width:760px){.legal h1{font-size:clamp(28px,7vw,48px);letter-spacing:-1px}}
+
+/* Archivierungsablauf und Ergebnisübersicht der Werkbank */
+[aria-labelledby="retro"] .retro-flow{padding-inline-start:1.75rem;margin-block:1rem 2rem}
+[aria-labelledby="retro"] .retro-flow>li{padding:.75rem 1rem;margin-block:.6rem;border:1px solid #343b2e;border-radius:8px;background:#191d16}
+[aria-labelledby="retro"] .retro-flow>li::marker{font-weight:bold;color:#d4f27d}
+[aria-labelledby="retro"] .retro-variants,[aria-labelledby="retro"] .retro-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.75rem}
+[aria-labelledby="retro"] .retro-variants{margin-block:1rem .25rem}
+[aria-labelledby="retro"] .retro-variants>div,[aria-labelledby="retro"] .retro-metrics>div{padding:.75rem;border:1px solid #343b2e;border-radius:8px}
+[aria-labelledby="retro"] .retro-metrics>div{background:#191d16}
+[aria-labelledby="retro"] .retro-variants dt,[aria-labelledby="retro"] .retro-metrics dd{font-weight:bold;color:#d4f27d}
+[aria-labelledby="retro"] .retro-variants dd,[aria-labelledby="retro"] .retro-metrics dd{margin:.35rem 0 0}
+.lionheart-originals .project-image img{max-height:420px}
+.lionheart-originals video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#090e12}
+[aria-labelledby="retro"] .retro-variants>div{display:block}
+[aria-labelledby="retro"] .retro-variants dd{text-align:left;overflow-wrap:normal}
+[aria-labelledby="retro"] .project-gallery+h3{margin-top:1.75rem}
+[aria-labelledby="batocera"] .project-image figcaption a{display:inline;padding:0;text-decoration:underline}

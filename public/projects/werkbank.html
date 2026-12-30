@@ -19,23 +19,87 @@
   </section>
   <section class="screens" aria-labelledby="retro">
     <h2 id="retro">Retro Disk Preservation / Greaseweazle</h2>
-    <p>Die per USB angeschlossene Station mit Greaseweazle V4.1 und 3½-Zoll-Laufwerk ist in Betrieb. Erste Amiga-Disketten wurden als ADF- und SCP-Abbilder erfasst. Eine vollständig verifizierte Archivierung und ein bestätigter Test aus Zurückschreiben und erneutem Einlesen stehen noch aus.</p>
-    <p>Ziel ist es, Originaldisketten digital zu sichern, die Abbilder in Emulatoren zu nutzen und bei Bedarf wieder physische Disketten für Originalhardware zu erstellen. Für C64 und C128 ist eine zweite Station mit 5¼-Zoll-Laufwerk geplant. Das Board ist vorhanden, das Laufwerk fehlt noch.</p>
-    <div class="project-gallery">
+    <p class="muted"><time datetime="2026-12-30">Stand 30. Dezember 2026</time></p>
+    <h3>Vom Originaldatenträger zum digitalen Spielearchiv</h3>
+    <p>Disketten altern. Das Projekt hält historische Amiga-Software aus der eigenen Sammlung langfristig nutzbar. Die per USB angeschlossene Station mit Greaseweazle V4.1 und externem 3½-Zoll-Laufwerk liest die magnetischen Rohdaten der Disketten aus. Die Originale bleiben unverändert.</p>
+    <p>Die SCP-Abbilder dienen als Archivmaster. Bei geeigneten Formaten lassen sich daraus ADF-Diskettenabbilder erzeugen. Aufnahmeprotokolle, Dateisystemanalysen und SHA-256-Prüfsummen dokumentieren die Sicherung.</p>
+    <h3>Praxisprojekt: Lionheart (Thalion, 1993)</h3>
+    <p>Lionheart liegt mit Originalverpackung und vier Originaldisketten in der eigenen Sammlung vor. Das Spiel lief zunächst auf einem Commodore Amiga 500 mit Commodore-1084S-Röhrenmonitor. Anschließend wurden die vier Originaldisketten mit Greaseweazle als SCP gesichert und zu vier vollständigen ADF-Abbildern dekodiert. Die Dateisystemstrukturen und die Integrität der Originaldateien wurden geprüft.</p>
+    <div class="project-gallery lionheart-originals">
       <figure class="project-image">
-        <a href="../assets/projects/werkbank/amiga-960.jpg"><img src="../assets/projects/werkbank/amiga-960.jpg" srcset="../assets/projects/werkbank/amiga-480.jpg 480w, ../assets/projects/werkbank/amiga-960.jpg 960w" sizes="(max-width: 760px) calc(100vw - 36px), 560px" width="960" height="720" alt="Amiga 500 mit Röhrenmonitor, Diskettenlaufwerken und Joystick" decoding="async" loading="lazy"></a>
-        <figcaption>Amiga-500-Arbeitsplatz</figcaption>
+        <a href="../assets/projects/werkbank/lionheart-amiga-500.jpg"><img src="../assets/projects/werkbank/lionheart-amiga-500.jpg" width="1536" height="1152" alt="Amiga 500, Originaldisketten und Lionheart auf dem Röhrenmonitor" decoding="async" loading="lazy"></a>
+        <figcaption>Originaldisketten und Funktionstest auf dem Amiga 500</figcaption>
       </figure>
+      <figure class="project-image">
+        <a href="../assets/projects/werkbank/lionheart-intro-1084s.jpg"><img src="../assets/projects/werkbank/lionheart-intro-1084s.jpg" width="1536" height="1152" alt="Lionheart-Originalverpackung vor einem Commodore 1084S, der das Intro zeigt" decoding="async" loading="lazy"></a>
+        <figcaption>Originalverpackung und Intro auf dem Commodore 1084S</figcaption>
+      </figure>
+      <figure class="project-image">
+        <a href="../assets/projects/werkbank/lionheart-originalverpackung.jpg"><img src="../assets/projects/werkbank/lionheart-originalverpackung.jpg" width="1152" height="1536" alt="Hochformatige Detailaufnahme der Lionheart-Originalverpackung mit Löwenmotiv" decoding="async" loading="lazy"></a>
+        <figcaption>Lionheart (Thalion, 1993) · Originalausgabe aus der eigenen Sammlung</figcaption>
+      </figure>
+      <figure class="project-image">
+        <video controls preload="none" playsinline width="1280" height="720"
+          poster="../assets/projects/werkbank/lionheart-video-poster.jpg" aria-label="Lionheart auf dem Commodore-Röhrenmonitor">
+          <source src="../assets/projects/werkbank/lionheart-amiga-500.mp4" type="video/mp4">
+          Das Video kann in diesem Browser nicht wiedergegeben werden.
+        </video>
+        <figcaption>Lionheart im laufenden Betrieb auf dem Amiga 500 · Video ohne Ton</figcaption>
+      </figure>
+    </div>
+    <h3>Digitalisierungsstation und Prüfergebnisse</h3>
+    <div class="project-gallery">
       <figure class="project-image">
         <a href="../assets/projects/werkbank/greaseweazle-730.jpg"><img src="../assets/projects/werkbank/greaseweazle-730.jpg" srcset="../assets/projects/werkbank/greaseweazle-480.jpg 480w, ../assets/projects/werkbank/greaseweazle-730.jpg 730w" sizes="(max-width: 760px) calc(100vw - 36px), 560px" width="730" height="650" alt="Nahaufnahme des 3½-Zoll-Laufwerks mit blauer Betriebsanzeige" decoding="async" loading="lazy"></a>
         <figcaption>3½-Zoll-Laufwerk der Greaseweazle-Station</figcaption>
       </figure>
+      <figure class="project-image">
+        <a href="../assets/projects/werkbank/lionheart-whdload-pruefung.png"><img src="../assets/projects/werkbank/lionheart-whdload-pruefung.png" width="641" height="511" alt="AmigaDOS meldet 159 erfolgreich entpackte Dateien" decoding="async" loading="lazy"></a>
+        <figcaption>WHDLoad-Fassung · Prüfung des LHA-Archivs in AmigaDOS</figcaption>
+      </figure>
+      <figure class="project-image">
+        <a href="../assets/projects/werkbank/lionheart-amiga-forever.png"><img src="../assets/projects/werkbank/lionheart-amiga-forever.png" width="1274" height="1064" alt="Lionheart lädt in einem Emulatorfenster mit dem Thalion-Logo" decoding="async" loading="lazy"></a>
+        <figcaption>Start der aus Originaldisketten erstellten Spielfassung in Amiga Forever</figcaption>
+      </figure>
     </div>
+    <h3>Vom Original zur archivierten Spielfassung</h3>
+    <ol class="retro-flow">
+      <li><strong>Originaldisketten und Amiga 500</strong><br>Das Spiel auf Originalhardware erproben.</li>
+      <li><strong>Greaseweazle</strong><br>Magnetische Rohdaten erfassen.</li>
+      <li><strong>SCP</strong><br>Unveränderte Archivmaster sichern.</li>
+      <li><strong>ADF</strong><br>Standardsektoren als Diskettenabbilder dekodieren.</li>
+      <li><strong>Drei Fassungen für Amiga Forever</strong>
+        <dl class="retro-variants">
+          <div><dt>Diskettenfassung · RP9</dt><dd>Vier ADF-Abbilder in einem RP9-Paket. Spielstart, Intro, Controller-Steuerung und Diskettenwechsel wurden in Amiga Forever praktisch erprobt.</dd></div>
+          <div><dt>Festplattenfassung · HDF / RP9</dt><dd>Mit Thalions ursprünglicher Installationslogik erstellt und bis ins Spiel getestet. Die Festplattenfassung lädt deutlich schneller und benötigt keine Diskettenwechsel.</dd></div>
+          <div><dt>WHDLoad · LHA / RP9</dt><dd>Mit dem offiziellen WHDLoad-Slave 2.4 aus den eigenen Originaldaten erstellt. Das LHA wurde gepackt, entpackt und inhaltlich verifiziert. Mit der korrigierten Konfiguration für einen Amiga 1200 mit Kickstart 3.1 und 8 MB Fast RAM startete die Fassung direkt aus Amiga Forever.</dd></div>
+        </dl>
+      </li>
+      <li><strong>Gemeinsames Archiv</strong><br>Archivmaster, Abbilder und Spielfassungen mit Dokumentation und Prüfsummen ablegen.</li>
+    </ol>
+    <p>Alle drei Fassungen stehen als eigenständige Spieleinträge in Amiga Forever bereit.</p>
+    <h3>Ergebnis der Digitalisierung</h3>
+    <dl class="retro-metrics">
+      <div><dt>Originaldisketten</dt><dd>4</dd></div>
+      <div><dt>Erfasste Spuren</dt><dd>656</dd></div>
+      <div><dt>Umdrehungen pro Spur</dt><dd>5</dd></div>
+      <div><dt>Dekodierte Standardsektoren</dt><dd>7.040</dd></div>
+      <div><dt>Festgestellte Sektorfehler</dt><dd>0</dd></div>
+      <div><dt>Geprüfte Originaldateien</dt><dd>167</dd></div>
+      <div><dt>Digitale Spielfassungen</dt><dd>3</dd></div>
+      <div><dt>Dateien im Komplettarchiv</dt><dd>565</dd></div>
+      <div><dt>Archivgröße</dt><dd>rund 202 MB</dd></div>
+    </dl>
+    <h3>Dokumentation und Langzeitarchivierung</h3>
+    <p>Ein Anwenderhandbuch hält den Weg von der Aufnahme bis zur Emulation fest. Das lokale Komplettarchiv enthält die Diskettenabbilder und Spielfassungen sowie Hilfsskripte, Konfigurationsvorlagen, Werkzeuge, Bilder, Aufnahmeprotokolle, Prüfberichte und Prüfsummen. So lässt sich das Verfahren auch ohne KI-Werkzeuge nachvollziehen und wiederholen.</p>
+    <p>Das Archiv dient der privaten Erhaltung eigener Originalsoftware. Diskettenabbilder, installierte Spielfassungen und Archivpakete bleiben im privaten Bestand.</p>
   </section>
   <section class="screens" aria-labelledby="batocera">
-    <h2 id="batocera">Batocera – Retro-Gaming auf einem USB-Stick</h2>
-    <p>Für dieses Experiment wurde Batocera, ein eigenständiges Linux-basiertes Betriebssystem für Retro-Gaming, auf einem 128-GB-USB-Stick eingerichtet und praktisch erprobt. Installation, Konfiguration und Befüllung der portablen Umgebung verliefen problemlos.</p>
-    <p>Im Mittelpunkt standen die Controller-Konfiguration, die Gestaltung der Benutzeroberfläche und der Einsatz verschiedener Emulationssysteme.</p>
+    <h2 id="batocera">Retro Station – Portable Retro-Gaming-Umgebung</h2>
+    <p><strong>Projektstatus: Erfolgreich abgeschlossen · Version 1.0 Goldmaster</strong></p>
+    <p>Aus dem Batocera-Experiment auf einem USB-Stick entstand eine portable Retro-Gaming-Umgebung für historische Heimcomputer, Spielkonsolen und Arcade-Systeme.</p>
+    <p>Die Emulationssysteme wurden für eine einheitliche Controller-Bedienung und Oberfläche eingerichtet. Beschreibungen, Covergrafiken und Gameplay-Vorschauen ergänzen die Spielebibliothek. Praktische Tests halfen dabei, Besonderheiten einzelner Plattformen und Spiele zu berücksichtigen.</p>
+    <p>Die Umgebung wurde auf unterschiedlichen PC-Systemen erfolgreich in Betrieb genommen. Ein dokumentiertes Pflege- und Sicherungsverfahren unterstützt den regulären Betrieb.</p>
     <div class="project-gallery">
       <figure class="project-image">
         <a href="../assets/projects/werkbank/batocera-bootlogo.png"><img src="../assets/projects/werkbank/batocera-bootlogo.png" width="1920" height="1080" alt="Offizielles Batocera-Bootlogo" decoding="async" loading="lazy"></a>
